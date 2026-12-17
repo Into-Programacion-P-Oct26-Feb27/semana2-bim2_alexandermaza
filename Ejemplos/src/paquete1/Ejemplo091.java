@@ -18,29 +18,29 @@ public class Ejemplo091 {
      */
     public static void main(String[] args) {
         // Declarar y generar arreglos en Java
-        
+
         // Se declara un arreglo de tipo double, llamado promedios
-        double[] promedios =  {8.1, 9, 9.5, 10, 9.9};
+        double[] promedios = {8.1, 9, 9.5, 10, 9.9};
         String[] estudiantes = {"Luis", "Ana", "Mónica", "José", "Juan"};
-        String[] carreras = {"Computacion", "Electronica", "Economia", 
-        "Derecho", "Medicina"};
+        String[] carreras = {"Computacion", "Electronica", "Economia",
+            "Derecho", "Medicina"};
         String[] ciclo = {"Ciclo1", "Ciclo2", "Ciclo3", "Ciclo4", "Ciclo5"};
-        
+
         String mensajeFinal = ""; // variable que acumula un reporte final
         // Se hace uso del ciclo repetitivo for para recorrer los arreglos
         // y presentar los valore de las posiciones
-        
+
         for (int i = 0; i < promedios.length; i++) { // estudiantes.length 
             mensajeFinal = String.format(
                     "%sEstudiante:%s - carrera: %s - ciclo: %s - promedio: "
-                            + "%.4f\n", 
+                    + "%.4f\n",
                     mensajeFinal,
                     estudiantes[i].toUpperCase(),
                     carreras[i],
                     ciclo[i],
                     promedios[i]);
         }
-        
+
         System.out.printf("%s\n", mensajeFinal);
         /*
         
@@ -49,7 +49,7 @@ public class Ejemplo091 {
         Estudiante:MÓNICA - promedio: 9,5000
         Estudiante:JOSÉ - promedio: 10,0000
         Estudiante:JUAN - promedio: 9,9000
-        */
+         */
     }
 
 }
